@@ -1,7 +1,7 @@
 ---
 title:  "Improving CIVIC Platform's landing page"
 description: "A brief case study"
-date:   2019-12-20 10:00:00 -0700
+date:   2019-06-20 10:00:00 -0700
 categories: case-study
 ---
 ![CIVIC landing page introducing the public-data platform and ways to contribute](../../assets/posts/civic-platform-final.png)
