@@ -3,6 +3,7 @@ name: Deploy Astro site to Pages
 on:
   push:
     branches: ["main"]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -11,8 +12,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -26,10 +27,11 @@ jobs:
         with:
           node-version: 24
 
-      - name: Check types and generated site
-        run: npm run check && node --test tests/site.test.mjs
+      - name: Lint, check formatting and types, and test the generated site
+        run: npm run lint && npm run fmt:check && npm run check && node --test tests/site.test.mjs
 
   deploy:
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ github.event.deployment.payload.web_url || steps.deployment.outputs.page_url }}
