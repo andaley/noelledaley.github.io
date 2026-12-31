@@ -1,0 +1,137 @@
+---
+import ContactLink from "../components/ContactLink.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="About"
+  description="I’m a staff software engineer in Portland, Oregon, with 12 years of experience building developer tools."
+>
+  <article class="article">
+    <h1>Hi, I’m Adrianne.</h1>
+    <p>
+      I’m a staff software engineer in Portland, Oregon, with 12 years of experience building
+      developer tools. I thrive working at the intersection of user experience and developer
+      experience. Lately that has involved design systems and platform work.
+    </p>
+    <p>
+      <ContactLink />
+    </p>
+
+    <h2>A brief work history</h2>
+    <ol class="timeline">
+      <li>
+        <h3>
+          <a class="hit-area" href="https://www.honeycomb.io/">
+            Honeycomb
+          </a>
+        </h3>
+        <p class="meta">
+          Staff Software Engineer · <time datetime="2024">2024</time> – present
+        </p>
+        <p>
+          I lead the UI Enablement team, building Honeycomb’s design system, data visualization
+          library, and frontend platform. I also work on web performance, product usage insights,
+          and agent harnesses for AI-assisted UI work.
+        </p>
+      </li>
+
+      <li>
+        <h3>
+          <a class="hit-area" href="https://www.hashicorp.com/">
+            HashiCorp
+          </a>
+        </h3>
+        <p class="meta">
+          Senior and Staff Software Engineer · <time datetime="2018">2018</time> –{" "}
+          <time datetime="2024">2024</time>
+        </p>
+        <p>
+          I led the{" "}
+          <a href="https://www.hashicorp.com/en/products/vault/hcp-vault-dedicated">HCP Vault</a> UI
+          team from prototype to general availability and beyond. Along the way I helped establish
+          HashiCorp’s UI platform. Before that, I built Vault’s first data visualization and its
+          component library.
+        </p>
+      </li>
+
+      <li>
+        <h3>
+          <a class="hit-area" href="https://newrelic.com/">
+            New Relic
+          </a>
+        </h3>
+        <p class="meta">
+          Software Engineer I–III · <time datetime="2014">2014</time> –{" "}
+          <time datetime="2018">2018</time>
+        </p>
+        <p>
+          I built features for analyzing application errors and rebuilt an internal Rails
+          application. I also contributed to the design system and co-led an internal UI education
+          group.
+        </p>
+      </li>
+    </ol>
+
+    <h2>Before engineering</h2>
+    <p>
+      Before I wrote software for a living I studied sociology and worked in developer relations.
+      The former taught me to critically assess how people interact with systems, while the latter
+      showed me what it feels like to build them. Both left me with a lasting commitment to building
+      tools that put people first.
+    </p>
+
+    <h2>Away from the keyboard</h2>
+    <p>
+      You’ll find me riding bikes, hiking in the mountains, playing music or scheming up my next big{" "}
+      <a href="https://drive.google.com/open?id=1muxaKlQ9ndnV7dptPwHesS8o89w&usp=sharing">
+        travel adventure
+      </a>
+      .
+    </p>
+  </article>
+</BaseLayout>
+
+<style>
+  .timeline {
+    --timeline: color-mix(in oklab, var(--ink) 18%, var(--paper));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .timeline li {
+    position: relative;
+    padding-inline-start: 2.25rem;
+    padding-block-end: 1rem;
+  }
+  .timeline li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0.3125rem;
+    inset-block: 0;
+    inline-size: 1px;
+    background: var(--timeline);
+  }
+  .article .timeline li + li {
+    margin-block-start: 0;
+  }
+  .timeline li:first-child::before {
+    inset-block-start: 1.25rem;
+  }
+  .timeline li:last-child::before {
+    background: linear-gradient(to bottom, var(--timeline) 20%, transparent);
+  }
+  .timeline li::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.875rem;
+    inline-size: 0.6875rem;
+    block-size: 0.6875rem;
+    border-radius: 50%;
+    background: var(--timeline);
+  }
+  .timeline h3 {
+    margin-block-start: 0 !important;
+  }
+</style>

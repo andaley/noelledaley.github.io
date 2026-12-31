@@ -1,0 +1,84 @@
+---
+import { render } from "astro:content";
+import RelatedLinks from "../../components/RelatedLinks.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { formatPostDate, getPosts, postSlug, postUrl } from "../../lib/posts";
+
+export async function getStaticPaths() {
+  const entries = (await getPosts()).toReversed();
+  return entries.map((entry, i) => ({
+    params: { slug: postSlug(entry) },
+    props: { entry, previous: entries[i - 1], next: entries[i + 1] },
+  }));
+}
+
+const { entry, previous, next } = Astro.props;
+const { Content } = await render(entry);
+const date = formatPostDate(entry.data.date);
+---
+
+<BaseLayout title={entry.data.title} description={entry.data.description} type="article">
+  <article class="article prose">
+    <h1>{entry.data.title}</h1>
+    <p class="meta">
+      <time datetime={entry.data.date.toISOString()}>{date}</time>
+    </p>
+    <Content />
+    {entry.data.relatedLinks && <RelatedLinks links={entry.data.relatedLinks} />}
+  </article>
+  {(previous || next) && (
+    <nav class="post-nav" aria-label="More posts">
+      {previous && (
+        <a class="previous" href={postUrl(previous)} rel="prev">
+          <span>Previous</span>
+          {previous.data.title}
+        </a>
+      )}
+      {next && (
+        <a class="next" href={postUrl(next)} rel="next">
+          <span>Next</span>
+          {next.data.title}
+        </a>
+      )}
+    </nav>
+  )}
+</BaseLayout>
+
+<style>
+  .post-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-block-start: 5rem;
+    padding-block-start: 3rem;
+    border-block-start: 1px solid var(--border-subtle);
+  }
+  .post-nav a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+  .post-nav a:hover {
+    text-decoration: underline;
+  }
+  .post-nav span {
+    font: 0.9rem/1.5 var(--sans);
+    color: var(--secondary);
+  }
+  .post-nav .next {
+    grid-column: 2;
+    text-align: end;
+    align-items: end;
+  }
+  @media (max-width: 36rem) {
+    .post-nav {
+      grid-template-columns: 1fr;
+    }
+    .post-nav .next {
+      grid-column: auto;
+    }
+  }
+</style>

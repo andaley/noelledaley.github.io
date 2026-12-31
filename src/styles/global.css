@@ -1,0 +1,303 @@
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-italic-latin.woff2") format("woff2");
+}
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(oklch(99.5% 0.002 80), oklch(19% 0.004 80));
+  --ink: light-dark(oklch(25% 0.005 80), oklch(93% 0.006 80));
+  --secondary: light-dark(oklch(45% 0.008 80), oklch(74% 0.008 80));
+  --surface: light-dark(oklch(95.5% 0.006 80), oklch(23.5% 0.006 80));
+  --border-subtle: light-dark(oklch(25% 0.005 80 / 0.1), oklch(93% 0.006 80 / 0.1));
+  --border-strong: light-dark(oklch(25% 0.005 80 / 0.18), oklch(93% 0.006 80 / 0.18));
+  --accent: light-dark(oklch(50% 0.16 330), oklch(76% 0.117 330));
+  --accent-underline: light-dark(oklch(64% 0.161 330), oklch(54% 0.123 330));
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: var(--serif);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  --z-skip-link: 100;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1.25rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+[id] {
+  scroll-margin-block-start: 2rem;
+}
+[hidden] {
+  display: none !important;
+}
+.shell {
+  max-inline-size: 46rem;
+  margin-inline: auto;
+  padding: 4rem 2.25rem 2rem;
+}
+a,
+button {
+  font: inherit;
+  color: inherit;
+}
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: var(--accent-underline);
+}
+a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+:where(a, button, input):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+.hit-area {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+.hit-area::before {
+  content: "";
+  position: absolute;
+  inset: -0.625rem 0;
+}
+.inline-icon {
+  inline-size: 0.85em;
+  block-size: 0.85em;
+  margin-inline-start: 0.3em;
+  vertical-align: -0.08em;
+}
+.skip-link {
+  position: fixed;
+  z-index: var(--z-skip-link);
+  inset: 1rem auto auto 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--paper);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.name {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  font-size: 1.4rem;
+  text-decoration: none;
+  letter-spacing: -0.03em;
+}
+.site-header nav {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 1.0625rem;
+}
+.theme-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.theme-toggle:hover {
+  color: var(--accent);
+}
+footer .inline-icon {
+  margin-inline: 0 0.3em;
+}
+.theme-toggle[data-next="light"] .icon-dark,
+.theme-toggle[data-next="dark"] .icon-light {
+  display: none;
+}
+.site-header nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  text-decoration: none;
+}
+.site-header nav a::before {
+  content: "";
+  position: absolute;
+  inset-inline: -0.5rem;
+  inset-block: 0;
+}
+.site-header nav a[aria-current] {
+  text-decoration-line: underline;
+}
+h1,
+h2,
+h3,
+p {
+  margin-block-start: 0;
+}
+h1 {
+  font-size: clamp(2.6rem, 1.7rem + 3.4vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.09;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+time,
+.meta,
+footer {
+  font-family: var(--sans);
+  color: var(--secondary);
+}
+.article {
+  padding-block-start: 4.75rem;
+}
+.article > h1:first-of-type {
+  max-inline-size: 18ch;
+}
+.article h2 {
+  margin-block: 3rem 1rem;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+.article h3 {
+  margin-block: 2.25rem 0.75rem;
+  font-size: 1.45rem;
+}
+.article img,
+.article iframe {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  margin-block: 2rem;
+}
+.article iframe {
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+.article pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background: var(--surface) !important;
+  font-size: 0.9rem;
+}
+.article .astro-code span {
+  color: light-dark(var(--shiki-light), var(--shiki-dark));
+}
+.article code {
+  font-size: 0.9em;
+}
+.article li + li {
+  margin-block-start: 0.25rem;
+}
+.meta {
+  font-size: 0.95rem;
+  margin-block-end: 1rem;
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-block-start: 5rem;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--border-subtle);
+  font-size: 0.875rem;
+}
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+footer :is(a, .theme-toggle) {
+  position: relative;
+  white-space: nowrap;
+}
+footer :is(a, .theme-toggle)::before {
+  content: "";
+  position: absolute;
+  inset: -0.75rem;
+}
+@media (max-width: 36rem) {
+  body {
+    font-size: 1.125rem;
+  }
+  .shell {
+    padding: 1.75rem 1.5rem;
+  }
+  .site-header {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+  }
+  .site-header nav {
+    gap: 1.25rem;
+  }
+  .article {
+    padding-block-start: 3.5rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  a,
+  button {
+    transition:
+      color 150ms ease-out,
+      text-decoration-color 150ms ease-out;
+  }
+  @view-transition {
+    navigation: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@media print {
+  .site-header,
+  .skip-link,
+  footer {
+    display: none;
+  }
+  .shell {
+    max-inline-size: none;
+    padding: 0;
+  }
+}

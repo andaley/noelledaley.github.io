@@ -1,0 +1,54 @@
+---
+import ContactLink from "../components/ContactLink.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PostList from "../components/PostList.astro";
+import { getPosts } from "../lib/posts";
+
+const recent = (await getPosts()).slice(0, 3);
+---
+
+<BaseLayout>
+  <section class="hero">
+    <h1>Product &amp; design engineer</h1>
+    <p>
+      I build developer tools and the sociotechnical systems around them. I specialize in design
+      systems and frontend infrastructure, with a focus on UX, accessibility, and maintainability.
+    </p>
+    <ContactLink />
+  </section>
+  <section class="section" aria-labelledby="recent-posts">
+    <h2 class="section-title" id="recent-posts">
+      Recent posts
+    </h2>
+    <PostList posts={recent} />
+    <a class="hit-area" href="/posts/">
+      View all posts
+    </a>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding-block-start: 5.25rem;
+  }
+  .hero h1 {
+    max-inline-size: 18ch;
+  }
+  .hero p {
+    max-inline-size: 54ch;
+  }
+  .section {
+    margin-block-start: 3.5rem;
+  }
+  .section-title {
+    font-family: var(--sans);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--secondary);
+  }
+  @media (max-width: 36rem) {
+    .hero {
+      padding-block-start: 3.5rem;
+    }
+  }
+</style>
