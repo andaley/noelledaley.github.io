@@ -183,40 +183,6 @@ footer {
   font-family: var(--sans);
   color: var(--secondary);
 }
-.posts-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.posts-list a {
-  position: relative;
-  display: inline-block;
-  font-size: 1.25rem;
-  text-decoration: none;
-}
-.posts-list a:hover {
-  text-decoration: underline;
-}
-.posts-list a::before {
-  content: "";
-  position: absolute;
-  inset-block: -0.5rem;
-  inset-inline: 0;
-}
-.posts-list time {
-  display: block;
-  font-size: 0.9rem;
-}
-.posts-list p {
-  margin-block: 0.25rem;
-  font-family: var(--sans);
-  font-size: 1rem;
-  line-height: 1.5;
-  color: var(--secondary);
-}
-.posts-list li {
-  margin-block: 0 2.25rem;
-}
 .article {
   padding-block-start: 4.75rem;
 }

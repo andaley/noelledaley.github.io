@@ -1,0 +1,57 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { formatPostDate, postUrl } from "../lib/posts";
+
+interface Props {
+  posts: CollectionEntry<"posts">[];
+}
+
+const { posts } = Astro.props;
+---
+
+<ul class="posts-list" role="list">
+  {posts.map((entry) => (
+    <li>
+      <a href={postUrl(entry)}>{entry.data.title}</a>
+      <p>{entry.data.description}</p>
+      <time datetime={entry.data.date.toISOString()}>{formatPostDate(entry.data.date)}</time>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .posts-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .posts-list a {
+    position: relative;
+    display: inline-block;
+    font-size: 1.25rem;
+    text-decoration: none;
+  }
+  .posts-list a:hover {
+    text-decoration: underline;
+  }
+  .posts-list a::before {
+    content: "";
+    position: absolute;
+    inset-block: -0.5rem;
+    inset-inline: 0;
+  }
+  .posts-list time {
+    display: block;
+    font-size: 0.9rem;
+  }
+  .posts-list p {
+    margin-block: 0.25rem;
+    font-family: var(--sans);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--secondary);
+  }
+  .posts-list li {
+    margin-block: 0 2.25rem;
+  }
+</style>

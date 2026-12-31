@@ -114,7 +114,10 @@ test("slide decks have descriptive names and permanent links", () => {
 });
 
 test("publication dates use Pacific time without changing timestamps", () => {
-  const index = readFileSync("dist/posts/index.html", "utf8");
+  const index = readFileSync("dist/posts/index.html", "utf8").replaceAll(
+    / data-astro-cid-\w+/g,
+    "",
+  );
   for (const [slug, timestamp, date] of [
     ["sustainable-career-development", "2016-06-23T00:28:11.000Z", "June 22, 2016"],
     ["observability-for-migrations", "2026-01-23T18:00:00.000Z", "January 23, 2026"],

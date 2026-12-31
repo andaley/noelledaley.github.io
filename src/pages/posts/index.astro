@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { formatPostDate, getPosts, postUrl } from "../../lib/posts";
+import PostList from "../../components/PostList.astro";
+import { getPosts } from "../../lib/posts";
 const posts = await getPosts();
 ---
 
@@ -10,14 +11,6 @@ const posts = await getPosts();
 >
   <article class="article">
     <h1>Writing, talks, and notes</h1>
-    <ul class="posts-list" role="list">
-      {posts.map((entry) => (
-        <li>
-          <a href={postUrl(entry)}>{entry.data.title}</a>
-          <p>{entry.data.description}</p>
-          <time datetime={entry.data.date.toISOString()}>{formatPostDate(entry.data.date)}</time>
-        </li>
-      ))}
-    </ul>
+    <PostList posts={posts} />
   </article>
 </BaseLayout>
