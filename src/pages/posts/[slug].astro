@@ -43,3 +43,42 @@ const date = formatPostDate(entry.data.date);
     </nav>
   )}
 </BaseLayout>
+
+<style>
+  .post-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-block-start: 5rem;
+    padding-block-start: 3rem;
+    border-block-start: 1px solid var(--border-subtle);
+  }
+  .post-nav a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+  .post-nav a:hover {
+    text-decoration: underline;
+  }
+  .post-nav span {
+    font: 0.9rem/1.5 var(--sans);
+    color: var(--secondary);
+  }
+  .post-nav .next {
+    grid-column: 2;
+    text-align: end;
+    align-items: end;
+  }
+  @media (max-width: 36rem) {
+    .post-nav {
+      grid-template-columns: 1fr;
+    }
+    .post-nav .next {
+      grid-column: auto;
+    }
+  }
+</style>

@@ -10,6 +10,14 @@ const links = [
 
 {links.map(({ label, href, Logo }) => (
   <a class="icon-link" href={href} rel="me" aria-label={label}>
-    <Logo class="inline-icon" aria-hidden="true" />
+    <Logo class="social-icon" aria-hidden="true" />
   </a>
 ))}
+
+<style>
+  .social-icon {
+    inline-size: 1.05em;
+    block-size: 1.05em;
+    vertical-align: -0.08em;
+  }
+</style>

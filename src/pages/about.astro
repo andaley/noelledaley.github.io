@@ -91,3 +91,47 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     </p>
   </article>
 </BaseLayout>
+
+<style>
+  .timeline {
+    --timeline: color-mix(in oklab, var(--ink) 18%, var(--paper));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .timeline li {
+    position: relative;
+    padding-inline-start: 2.25rem;
+    padding-block-end: 1rem;
+  }
+  .timeline li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0.3125rem;
+    inset-block: 0;
+    inline-size: 1px;
+    background: var(--timeline);
+  }
+  .article .timeline li + li {
+    margin-block-start: 0;
+  }
+  .timeline li:first-child::before {
+    inset-block-start: 1.25rem;
+  }
+  .timeline li:last-child::before {
+    background: linear-gradient(to bottom, var(--timeline) 20%, transparent);
+  }
+  .timeline li::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.875rem;
+    inline-size: 0.6875rem;
+    block-size: 0.6875rem;
+    border-radius: 50%;
+    background: var(--timeline);
+  }
+  .timeline h3 {
+    margin-block-start: 0 !important;
+  }
+</style>

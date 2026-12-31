@@ -33,3 +33,29 @@ const recent = (await getPosts()).slice(0, 3);
     </a>
   </section>
 </BaseLayout>
+
+<style>
+  .hero {
+    padding-block-start: 5.25rem;
+  }
+  .hero h1 {
+    max-inline-size: 18ch;
+  }
+  .hero p {
+    max-inline-size: 54ch;
+  }
+  .section {
+    margin-block-start: 3.5rem;
+  }
+  .section-title {
+    font-family: var(--sans);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--secondary);
+  }
+  @media (max-width: 36rem) {
+    .hero {
+      padding-block-start: 3.5rem;
+    }
+  }
+</style>

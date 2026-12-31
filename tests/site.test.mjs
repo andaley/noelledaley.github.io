@@ -121,7 +121,8 @@ test("publication dates use Pacific time without changing timestamps", () => {
   ]) {
     const time = `<time datetime="${timestamp}">${date}</time>`;
     const html = readFileSync(`dist/posts/${slug}/index.html`, "utf8");
-    assert.equal(html.match(/<time\b[^>]*>[^<]*<\/time>/)?.[0], time, `${slug}: ${date}`);
+    const found = html.match(/<time\b[^>]*>[^<]*<\/time>/)?.[0].replace(/ data-astro-cid-\w+/, "");
+    assert.equal(found, time, `${slug}: ${date}`);
     assert.ok(index.includes(time), `Posts index: ${date}`);
   }
 });
