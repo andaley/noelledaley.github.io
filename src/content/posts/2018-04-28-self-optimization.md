@@ -1,8 +1,17 @@
 ---
-layout: post
 title:  "Talk: You're Already Doing Just Fine: Thoughts on Trying to Track, Do, and Be All the Things"
+description: "My talk on self-optimizing yourself into oblivion"
 date:   2018-04-28 07:28:11 -0700
 categories: talks
+relatedLinks:
+  - title: "You're Already Doing Just Fine: slides"
+    url: https://speakerdeck.com/noelledaley/youre-already-doing-just-fine-thoughts-on-self-optimization
+  - title: Not In Any Particular Order, and Not A Gospel But
+    url: http://sarahendren.com/2018/03/06/not-in-any-particular-order-and-not-a-gospel-but/
+    author: Sara Hendren
+  - title: Improving Ourselves to Death
+    url: https://www.newyorker.com/magazine/2018/01/15/improving-ourselves-to-death
+    author: Alexandra Schwartz
 ---
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/1I1Mj8OrJkI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -14,10 +23,3 @@ After months of thinking about this the biggest thing I've learned is that so mu
 However the truth, I've found, is that most of us are already doing the best we can.
 
 Here's a video of the talk. It looks into the ways that culture and politics influence the need for self-improvement and argues for a gentler, more compassionate approach — one defined by our own values, not someone else’s.
-
-### Related links
-[You're Already Doing Just Fine - Slides](https://speakerdeck.com/noelledaley/youre-already-doing-just-fine-thoughts-on-self-optimization)
-
-[Not In Any Particular Order, and Not A Gospel But](http://sarahendren.com/2018/03/06/not-in-any-particular-order-and-not-a-gospel-but/)  - Sara Hendren
-
-[Improving Ourselves to Death](https://www.newyorker.com/magazine/2018/01/15/improving-ourselves-to-death)  - Alexandra Schwartz

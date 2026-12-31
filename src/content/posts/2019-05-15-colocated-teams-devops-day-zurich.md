@@ -1,8 +1,17 @@
 ---
-layout: post
 title:  "Talk: What Colocated Teams Can Learn from Remote Teams: DevOps Day Zurich 2019"
+description: "Spoiler: write things down"
 date:   2019-05-15 10:00:00 -0700
 categories: talks
+relatedLinks:
+  - title: Atlassian DACI Playbook
+    url: https://www.atlassian.com/team-playbook/plays/daci
+  - title: Is group chat making you sweat?
+    url: https://m.signalvnoise.com/is-group-chat-making-you-sweat/
+    author: Jason Fried
+  - title: “Bursty” Communication Can Help Remote Teams Thrive
+    url: https://behavioralscientist.org/bursty-communication-can-help-remote-teams-thrive/
+    author: Christoph Riedl and Anita Williams Woolley, Behavioral Scientist
 ---
 
 
@@ -15,9 +24,3 @@ In today’s distributed world it is increasingly important to embrace some form
 ## Slides
 
 <script async class="speakerdeck-embed" data-id="2c3d32afc2aa405d87cc1550e9d62b77" data-ratio="1.77777777777778" src="//speakerdeck.com/assets/embed.js"></script>
-
-
-### Related Links
-[Atlassian DACI Playbook](https://www.atlassian.com/team-playbook/plays/daci)
-[Is group chat making you sweat?](https://m.signalvnoise.com/is-group-chat-making-you-sweat/) - Jason Fried
-[“Bursty” Communication Can Help Remote Teams Thrive Behavioral Scientist](https://behavioralscientist.org/bursty-communication-can-help-remote-teams-thrive/) - Christoph Riedl and Anita Williams Woolley

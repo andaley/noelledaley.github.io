@@ -1,10 +1,9 @@
 ---
-layout: post
 title:  "Using Observability Tools to Track Frontend Migrations"
+description: "Using static analysis, OpenTelemetry and Honeycomb to track design system migrations"
 date:   2026-01-23 10:00:00 -0800
 categories: blog
 ---
-
 A year ago, my team and I were faced with a classic migration: replacing a swath of legacy components with updated design system components in a large monorepo. As with any other migration, its long-term viability rested on our ability to answer questions like:
 - How much progress have we made?
 - Which teams or product areas are still using deprecated components? 
@@ -114,11 +113,11 @@ Another notable gotcha here: Static analysis of a large codebase generates thous
 
 Now for the payoff: turning this data into actionable insights. Once the data landed in Honeycomb, I set up queries to track deprecated component usage along with design system component usage:
 
-<img src="../../../../img/deprecated-components.png" />
+![Chart showing deprecated component usage over time](../../assets/posts/deprecated-components.png)
 
 Next, I assembled saved queries into a board where I could view everything at a glance:
 
-<img src="../../../../img/lattice-adoption-dashboard.png" />
+![Dashboard of design system adoption and deprecated component usage](../../assets/posts/lattice-adoption-dashboard.png)
 
 We've been running this scan daily in CI for the last year. The data and dashboard have become a regular part of our team's roadmap planning, leveraging it to identify which product areas need migration support or which components have key feature gaps preventing teams from making progress. It's also become a one-stop shop for teams to check in on their progress without us stepping in.
 
