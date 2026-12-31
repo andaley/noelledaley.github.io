@@ -1,6 +1,6 @@
 ---
-import Moon from "@lucide/astro/icons/moon";
-import Sun from "@lucide/astro/icons/sun";
+import Moon from "@phosphor-icons/core/assets/regular/moon.svg";
+import Sun from "@phosphor-icons/core/assets/regular/sun.svg";
 import "../styles/global.css";
 
 interface Props {
@@ -90,8 +90,8 @@ const current = (href: string) => {
         <p>© {new Date().getFullYear()} Adrianne Daley</p>
         <div class="footer-links">
           <button class="theme-toggle" type="button" hidden>
-            <Sun class="inline-icon icon-light" />
-            <Moon class="inline-icon icon-dark" />
+            <Sun class="inline-icon icon-light" aria-hidden="true" />
+            <Moon class="inline-icon icon-dark" aria-hidden="true" />
             <span></span>
           </button>
         </div>
