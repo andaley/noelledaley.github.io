@@ -136,8 +136,13 @@ a:hover {
 .theme-toggle:hover {
   color: var(--accent);
 }
-.theme-toggle .inline-icon {
+footer .inline-icon {
   margin-inline: 0 0.3em;
+}
+footer .icon-link .inline-icon {
+  inline-size: 1.05em;
+  block-size: 1.05em;
+  margin-inline: 0;
 }
 .theme-toggle[data-next="light"] .icon-dark,
 .theme-toggle[data-next="dark"] .icon-light {
@@ -353,6 +358,7 @@ footer {
 }
 footer {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
@@ -367,6 +373,7 @@ footer {
 }
 footer :is(a, .theme-toggle) {
   position: relative;
+  white-space: nowrap;
 }
 footer :is(a, .theme-toggle)::before {
   content: "";

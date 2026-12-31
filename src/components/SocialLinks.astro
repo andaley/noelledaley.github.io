@@ -1,0 +1,15 @@
+---
+import GithubLogo from "@phosphor-icons/core/assets/fill/github-logo-fill.svg";
+import LinkedinLogo from "@phosphor-icons/core/assets/fill/linkedin-logo-fill.svg";
+
+const links = [
+  { label: "GitHub", href: "https://github.com/andaley", Logo: GithubLogo },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/adriannedaley", Logo: LinkedinLogo },
+];
+---
+
+{links.map(({ label, href, Logo }) => (
+  <a class="icon-link" href={href} rel="me" aria-label={label}>
+    <Logo class="inline-icon" aria-hidden="true" />
+  </a>
+))}

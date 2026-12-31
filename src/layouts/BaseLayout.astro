@@ -1,6 +1,7 @@
 ---
 import Moon from "@phosphor-icons/core/assets/regular/moon.svg";
 import Sun from "@phosphor-icons/core/assets/regular/sun.svg";
+import SocialLinks from "../components/SocialLinks.astro";
 import "../styles/global.css";
 
 interface Props {
@@ -89,6 +90,7 @@ const current = (href: string) => {
       <footer>
         <p>© {new Date().getFullYear()} Adrianne Daley</p>
         <div class="footer-links">
+          <SocialLinks />
           <button class="theme-toggle" type="button" hidden>
             <Sun class="inline-icon icon-light" aria-hidden="true" />
             <Moon class="inline-icon icon-dark" aria-hidden="true" />
