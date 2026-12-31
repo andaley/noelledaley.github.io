@@ -14,7 +14,7 @@ relatedLinks:
     author: Alexandra Schwartz
 ---
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1I1Mj8OrJkI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe title="You're Already Doing Just Fine: DonutJS talk" width="560" height="315" src="https://www.youtube.com/embed/1I1Mj8OrJkI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 I recently had the pleasure of speaking at [DonutJS](http://donutjs.club/) about my thoughts on self-optimization, self-improvement, and the tools and technology we use to measure our bodies and activities. This is a topic that has been heavy on my mind for the last few months as I've talked with others, struggled with my own health, and spent countless hours feeling confused and inadequate for being unable to use these tools to solve my problems.
 

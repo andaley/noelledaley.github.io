@@ -9,7 +9,7 @@ Last summer I had the pleasure of co-facilitating a discussion on tracking desig
 
 Here's a video recap and the [collaborative Figjam](https://bit.ly/454htOw) from the discussion.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/XW3PwYNpOtA?si=zp1TmilUaHokLvso" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/XW3PwYNpOtA?si=zp1TmilUaHokLvso" title="Tracking Design System Deviations: video recap from The Question" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ___
 

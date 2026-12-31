@@ -19,7 +19,7 @@ At a high level, the process is this:
 3.	Export via OpenTelemetry (OTLP) to your backend
 4.	Query + visualize adoption over time
 
-### Step 1: Scan the codebase for component usage
+## Step 1: Scan the codebase for component usage
 
 I used [react-scanner](https://github.com/moroshko/react-scanner) to crawl our codebase and extract React component usage. The tool ships with built-in processors, but I wrote a [custom processor](https://github.com/moroshko/react-scanner?tab=readme-ov-file#custom-processors) to gather important information like the component instance CODEOWNER and whether or not the component was deprecated:
 
@@ -37,7 +37,7 @@ const config = {
 };
 ```
 
-### Step 2: Emit Results as Spans
+## Step 2: Emit Results as Spans
 
 Once I had the component usage data, I needed to structure it for querying. The custom processor iterates through every component instance and sends it to Honeycomb as a span with properties like file path, component name, and which team owns the code:
 
@@ -86,7 +86,7 @@ Which teams have made the most migration progress this quarter?
 
 There is one important limitation here: Each scan is represented as a single trace (root span = the scan), with one child span per component instance. Because of this you’ll want to scope “instance count” queries to a single scan (or to the latest scan) to avoid double-counting. You can also consider adding a `scan.id` attribute to every span and ensure your queries filter for it.
 
-### Step 3: Configure OpenTelemetry
+## Step 3: Configure OpenTelemetry
 
 With the data shaped as spans, I needed to configure the plumbing to send it to an observability provider (in our case, Honeycomb). The OTel setup was straightforward — just point an OTLP exporter at Honeycomb:
 
@@ -109,7 +109,7 @@ const sdk = new NodeSDK({
 
 Another notable gotcha here: Static analysis of a large codebase generates thousands of spans. I had to increase `maxQueueSize` to avoid dropping data. To avoid the costs associated with this, you might choose to sample, restrict attributes, or limit your component scan to only certain components.
 
-### Step 4: Query and Visualize
+## Step 4: Query and Visualize
 
 Now for the payoff: turning this data into actionable insights. Once the data landed in Honeycomb, I set up queries to track deprecated component usage along with design system component usage:
 
