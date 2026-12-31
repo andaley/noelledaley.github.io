@@ -1,11 +1,11 @@
-import rss from '@astrojs/rss';
-import { getPosts, postUrl } from '../lib/posts';
+import rss from "@astrojs/rss";
+import { getPosts, postUrl } from "../lib/posts";
 
 export async function GET(context) {
   const posts = await getPosts();
   return rss({
-    title: 'Adrianne Daley',
-    description: 'Posts and talks by Adrianne Daley.',
+    title: "Adrianne Daley",
+    description: "Posts and talks by Adrianne Daley.",
     site: context.site,
     items: posts.map((entry) => ({
       title: entry.data.title,

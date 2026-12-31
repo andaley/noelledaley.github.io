@@ -406,7 +406,9 @@ footer :is(a, .theme-toggle)::before {
   }
   a,
   button {
-    transition: color 150ms ease-out, text-decoration-color 150ms ease-out;
+    transition:
+      color 150ms ease-out,
+      text-decoration-color 150ms ease-out;
   }
   @view-transition {
     navigation: auto;

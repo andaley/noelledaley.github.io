@@ -1,7 +1,7 @@
 ---
-title:  "Thoughts on trying to track, do, and be All the Things"
+title: "Thoughts on trying to track, do, and be All the Things"
 description: "My talk on self-optimizing yourself into oblivion"
-date:   2018-04-28 07:28:11 -0700
+date: 2018-04-28 07:28:11 -0700
 categories: talks
 relatedLinks:
   - title: "You're Already Doing Just Fine: slides"
@@ -13,6 +13,7 @@ relatedLinks:
     url: https://www.newyorker.com/magazine/2018/01/15/improving-ourselves-to-death
     author: Alexandra Schwartz
 ---
+
 I recently had the pleasure of speaking at [DonutJS](http://donutjs.club/) about my thoughts on self-optimization, self-improvement, and the tools and technology we use to measure our bodies and activities. This is a topic that has been heavy on my mind for the last few months as I've talked with others, struggled with my own health, and spent countless hours feeling confused and inadequate for being unable to use these tools to solve my problems.
 
 After months of thinking about this the biggest thing I've learned is that so much of our shame, anxiety, and pain could be relieved if we relinquished the idea that we're not doing "enough". I've found this type of thinking to be especially common in the tech industry where the pressure to keep up and remain relevant is accelerated by rapidly changing technology.

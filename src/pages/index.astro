@@ -1,21 +1,35 @@
 ---
-import ContactLink from '../components/ContactLink.astro';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { formatPostDate, getPosts, postUrl } from '../lib/posts';
+import ContactLink from "../components/ContactLink.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { formatPostDate, getPosts, postUrl } from "../lib/posts";
 
 const recent = (await getPosts()).slice(0, 3);
 ---
+
 <BaseLayout>
   <section class="hero">
     <h1>Product &amp; design engineer</h1>
-    <p>I build developer tools and the sociotechnical systems around them. I specialize in design systems and frontend infrastructure, with a focus on UX, accessibility, and maintainability.</p>
+    <p>
+      I build developer tools and the sociotechnical systems around them. I specialize in design
+      systems and frontend infrastructure, with a focus on UX, accessibility, and maintainability.
+    </p>
     <ContactLink />
   </section>
   <section class="section" aria-labelledby="recent-posts">
-    <h2 class="section-title" id="recent-posts">Recent posts</h2>
+    <h2 class="section-title" id="recent-posts">
+      Recent posts
+    </h2>
     <ul class="posts-list" role="list">
-      {recent.map((entry) => <li><a href={postUrl(entry)}>{entry.data.title}</a><p>{entry.data.description}</p><time datetime={entry.data.date.toISOString()}>{formatPostDate(entry.data.date)}</time></li>)}
+      {recent.map((entry) => (
+        <li>
+          <a href={postUrl(entry)}>{entry.data.title}</a>
+          <p>{entry.data.description}</p>
+          <time datetime={entry.data.date.toISOString()}>{formatPostDate(entry.data.date)}</time>
+        </li>
+      ))}
     </ul>
-    <a class="hit-area" href="/posts/">View all posts</a>
+    <a class="hit-area" href="/posts/">
+      View all posts
+    </a>
   </section>
 </BaseLayout>

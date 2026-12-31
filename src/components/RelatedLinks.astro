@@ -1,13 +1,19 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import type { CollectionEntry } from "astro:content";
 
 interface Props {
-  links: NonNullable<CollectionEntry<'posts'>['data']['relatedLinks']>;
+  links: NonNullable<CollectionEntry<"posts">["data"]["relatedLinks"]>;
 }
 
 const { links } = Astro.props;
 ---
+
 <h2>Related links</h2>
 <ul>
-  {links.map(({ title, url, author }) => <li><a href={url}>{title}</a>{author && ` by ${author}`}</li>)}
+  {links.map(({ title, url, author }) => (
+    <li>
+      <a href={url}>{title}</a>
+      {author && ` by ${author}`}
+    </li>
+  ))}
 </ul>

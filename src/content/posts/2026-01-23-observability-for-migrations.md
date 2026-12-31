@@ -1,12 +1,14 @@
 ---
-title:  "Tracking migrations with observability"
+title: "Tracking migrations with observability"
 description: "Using static analysis, OpenTelemetry and Honeycomb to track design system migrations"
-date:   2026-01-23 10:00:00 -0800
+date: 2026-01-23 10:00:00 -0800
 categories: blog
 ---
+
 A year ago, my team and I were faced with a classic migration: replacing a swath of legacy components with updated design system components in a large monorepo. As with any other migration, its long-term viability rested on our ability to answer questions like:
+
 - How much progress have we made?
-- Which teams or product areas are still using deprecated components? 
+- Which teams or product areas are still using deprecated components?
 - Which deprecated components are used most often?
 
 Observability platforms are famously adept at answering questions about your software in real time by querying, aggregating, and visualizing complex data. So while we typically associate them with runtime telemetry, I've found them to be equally powerful at storing static code analysis to keep track of large-scale migrations.
@@ -14,10 +16,11 @@ Observability platforms are famously adept at answering questions about your sof
 To illustrate, I'll walk through how I set up automated static code analysis scans and sent the data to an observability provider (Honeycomb) to track our design system migration.
 
 At a high level, the process is this:
-1.	Scan the codebase for component usage
-2.	Shape the results into queryable events/spans
-3.	Export via OpenTelemetry (OTLP) to your backend
-4.	Query + visualize adoption over time
+
+1.  Scan the codebase for component usage
+2.  Shape the results into queryable events/spans
+3.  Export via OpenTelemetry (OTLP) to your backend
+4.  Query + visualize adoption over time
 
 ## Step 1: Scan the codebase for component usage
 
@@ -56,7 +59,11 @@ export const componentUsageByCodeownerProcessor = async ({ prevResult }) => {
 
   for (const [componentName, { instances }] of Object.entries(prevResult)) {
     for (const instance of instances) {
-      const { location: { file }, importInfo: { moduleName }, props } = instance;
+      const {
+        location: { file },
+        importInfo: { moduleName },
+        props,
+      } = instance;
 
       // Enrich with codeowner data
       const owner = await repo.getOwner(file);
@@ -79,9 +86,10 @@ export const componentUsageByCodeownerProcessor = async ({ prevResult }) => {
   await sdk.shutdown();
 };
 ```
+
 _See a more complete example in [this gist](https://gist.github.com/andaley/1225db556423b9614e565e20c1322d85)._
 
-The attributes here are key to being able to query for all kinds of things: Which deprecated component is used most? Which props are unused? 
+The attributes here are key to being able to query for all kinds of things: Which deprecated component is used most? Which props are unused?
 Which teams have made the most migration progress this quarter?
 
 There is one important limitation here: Each scan is represented as a single trace (root span = the scan), with one child span per component instance. Because of this you’ll want to scope “instance count” queries to a single scan (or to the latest scan) to avoid double-counting. You can also consider adding a `scan.id` attribute to every span and ensure your queries filter for it.
@@ -100,7 +108,7 @@ const sdk = new NodeSDK({
         url: `${HONEYCOMB_ENDPOINT}/v1/traces`,
         headers: { "x-honeycomb-team": apiKey },
       }),
-      { maxQueueSize: 10000 } // Increase for large codebases
+      { maxQueueSize: 10000 }, // Increase for large codebases
     ),
   ],
   serviceName: "static-analysis",

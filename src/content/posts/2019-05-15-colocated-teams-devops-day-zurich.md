@@ -1,7 +1,7 @@
 ---
-title:  "What colocated teams can learn from remote teams"
+title: "What colocated teams can learn from remote teams"
 description: "Spoiler: write things down"
-date:   2019-05-15 10:00:00 -0700
+date: 2019-05-15 10:00:00 -0700
 categories: talks
 relatedLinks:
   - title: Atlassian DACI Playbook
@@ -14,10 +14,9 @@ relatedLinks:
     author: Christoph Riedl and Anita Williams Woolley, Behavioral Scientist
 ---
 
-
 <iframe title="What Colocated Teams Can Learn from Remote Teams: DevOps Day Zurich talk" src="https://player.vimeo.com/video/344515972" width="640" height="360" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
 
-This was a talk based on my [earlier research](https://medium.com/@elnoelle/what-colocated-teams-can-learn-from-remote-teams-f48bb4a708d1) on what makes remote work _work_. 
+This was a talk based on my [earlier research](https://medium.com/@elnoelle/what-colocated-teams-can-learn-from-remote-teams-f48bb4a708d1) on what makes remote work _work_.
 
 In today’s distributed world it is increasingly important to embrace some form of a distributed workplace. Whether teams sit in the same room or in separate home offices around the world, there are certain practices you can follow that not only make your team more remote-friendly, but more inclusive, diverse and resilient. The talk took a look at the practices of thriving remote teams — specifically their adoption of a written culture — and highlighted that their best practices are beneficial to all teams, distributed or otherwise.
 

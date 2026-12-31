@@ -1,7 +1,7 @@
 ---
-title:  "Sustainable career development"
+title: "Sustainable career development"
 description: "On all the “shoulds”, and having a life outside of work"
-date:   2016-06-22 17:28:11 -0700
+date: 2016-06-22 17:28:11 -0700
 categories: talks
 ---
 
