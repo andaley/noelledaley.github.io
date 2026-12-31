@@ -63,9 +63,7 @@ const current = (href: string) => {
       try {
         const theme = localStorage.getItem("theme");
         if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
-      } catch {
-        // localStorage is blocked (for example, in private browsing): use the system theme.
-      }
+      } catch {}
     </script>
   </head>
   <body>
@@ -130,9 +128,7 @@ const current = (href: string) => {
               root.dataset.theme = theme;
               localStorage.setItem("theme", theme);
             }
-          } catch {
-            // localStorage is blocked: the theme changes but is not saved.
-          }
+          } catch {}
           sync();
         });
         systemDark.addEventListener("change", sync);
