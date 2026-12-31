@@ -6,7 +6,7 @@ import sharp from 'sharp';
 
 const origin = 'https://adriannedaley.com';
 const pages = globSync('dist/**/*.html');
-const posts = globSync('src/content/posts/*.{md,mdx}');
+const posts = globSync('src/content/posts/*.md');
 
 test('every post has a static page, index entry, and feed entry', () => {
   assert.ok(posts.length > 0);
@@ -20,7 +20,7 @@ test('every post has a static page, index entry, and feed entry', () => {
   const feed = readFileSync('dist/feed.xml', 'utf8');
   assert.equal((feed.match(/<item>/g) ?? []).length, posts.length);
   for (const post of posts) {
-    const slug = post.split(sep).at(-1).replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.mdx?$/, '');
+    const slug = post.split(sep).at(-1).replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.md$/, '');
     const url = `/posts/${slug}/`;
     assert.ok(existsSync(`dist${url}index.html`), post);
     assert.ok(index.includes(`href="${url}"`), post);
