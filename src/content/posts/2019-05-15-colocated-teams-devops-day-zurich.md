@@ -1,5 +1,5 @@
 ---
-title:  "Talk: What Colocated Teams Can Learn from Remote Teams: DevOps Day Zurich 2019"
+title:  "What colocated teams can learn from remote teams"
 description: "Spoiler: write things down"
 date:   2019-05-15 10:00:00 -0700
 categories: talks

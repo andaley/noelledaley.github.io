@@ -1,5 +1,5 @@
 ---
-title:  "Talk: You're Already Doing Just Fine: Thoughts on Trying to Track, Do, and Be All the Things"
+title:  "Thoughts on trying to track, do, and be All the Things"
 description: "My talk on self-optimizing yourself into oblivion"
 date:   2018-04-28 07:28:11 -0700
 categories: talks

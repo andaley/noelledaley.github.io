@@ -1,5 +1,5 @@
 ---
-title:  "Case Study: CIVIC Platform Landing Page"
+title:  "Improving CIVIC Platform's landing page"
 description: "A brief case study"
 date:   2019-12-20 10:00:00 -0700
 categories: case-study

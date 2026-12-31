@@ -1,5 +1,5 @@
 ---
-title:  "Talk: Sustainable Career Development: Advancing While Still Having Free Time"
+title:  "Sustainable career development"
 description: "On all the “shoulds”, and having a life outside of work"
 date:   2016-06-22 17:28:11 -0700
 categories: talks

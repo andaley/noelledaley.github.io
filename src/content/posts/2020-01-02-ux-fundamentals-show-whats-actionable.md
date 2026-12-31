@@ -1,5 +1,5 @@
 ---
-title:  "Fundamentals of Interaction Design: Showing What's Actionable"
+title:  "Better interaction design: showing what's actionable"
 description: "AKA: cut the cruft"
 date:   2020-01-02 10:00:00 -0700
 categories: blog

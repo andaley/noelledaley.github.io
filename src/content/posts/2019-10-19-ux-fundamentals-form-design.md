@@ -1,5 +1,5 @@
 ---
-title:  "Fundamentals of Interaction Design: Designing Better Forms"
+title:  "Better interaction design: forms"
 description: "A project-based foray into the most ubiquitous element on the web"
 date:   2019-10-19 10:00:00 -0700
 categories: blog

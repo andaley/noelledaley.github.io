@@ -1,5 +1,5 @@
 ---
-title:  "Using Observability Tools to Track Frontend Migrations"
+title:  "Tracking migrations with observability"
 description: "Using static analysis, OpenTelemetry and Honeycomb to track design system migrations"
 date:   2026-01-23 10:00:00 -0800
 categories: blog

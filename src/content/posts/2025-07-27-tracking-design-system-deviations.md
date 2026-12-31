@@ -1,5 +1,5 @@
 ---
-title:  "Tracking Design System Deviations"
+title:  "Tracking design system deviations"
 description: "How my team monitors feature gaps, not broken rules"
 date:   2025-07-27 07:28:11 -0700
 categories: talks
