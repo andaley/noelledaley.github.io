@@ -21,7 +21,7 @@ Build a new landing page that helps users understand what CIVIC is and how to ge
 - UX & UI Design
 
 ## Outcome
-[civicplatform.org](https://civicplatform.org) was launched in front of an audience of over 500 local and national government officials, community organizations, and members of the tech community. The new and improved site included navigation, less jargon, and more information about how different contributors can get involved. Making the landing page more accessible to multiple audiences was an important step towards helping the Civic Software Foundation achieve their ultimate goal of connecting communities with public data and inspiring them to learn more about civic issues.
+`civicplatform.org` was launched in front of an audience of over 500 local and national government officials, community organizations, and members of the tech community. The new and improved site included navigation, less jargon, and more information about how different contributors can get involved. Making the landing page more accessible to multiple audiences was an important step towards helping the Civic Software Foundation achieve their ultimate goal of connecting communities with public data and inspiring them to learn more about civic issues.
 
 ## Key Deliverables
 - Competitive Analysis
