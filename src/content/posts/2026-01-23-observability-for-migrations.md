@@ -2,7 +2,6 @@
 title: "Tracking migrations with observability"
 description: "Using static analysis, OpenTelemetry and Honeycomb to track design system migrations"
 date: 2026-01-23 10:00:00 -0800
-categories: blog
 ---
 
 A year ago, my team and I were faced with a classic migration: replacing a swath of legacy components with updated design system components in a large monorepo. As with any other migration, its long-term viability rested on our ability to answer questions like:

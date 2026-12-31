@@ -2,7 +2,6 @@
 title: "Better interaction design: showing what's actionable"
 description: "AKA: cut the cruft"
 date: 2020-01-02 10:00:00 -0700
-categories: blog
 ---
 
 In [my last post about UX fundamentals](/posts/ux-fundamentals-form-design/) I discussed reducing complexity to make forms more usable. This week I explored a second key principle of interaction design: showing only what is actionable. These days when so much of our time is spent interacting with technology, designer [Stefan Nikolovski](https://uxdesign.cc/@stefan_86044) says we can think of navigating interfaces as a ["UI commute"](https://uxdesign.cc/the-ui-commute-the-actual-reason-why-screens-are-burning-you-out-4634121305aa). We move across dropdown menus, buttons, and paragraphs, searching for clues that will help us complete our tasks. All of this can take a mental toll on us, causing fatigue, distraction, and information overload. One of the best ways designers can lessen a UI commute is by reducing the amount of information to show only what the user truly needs at the appropriate time. When designing it's helpful to keep these ideas in mind:

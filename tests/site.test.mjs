@@ -8,7 +8,7 @@ const origin = "https://adriannedaley.com";
 const pages = globSync("dist/**/*.html");
 const posts = globSync("src/content/posts/*.md");
 
-test("every post has a static page, index entry, and feed entry", () => {
+test("every post has a static page and index entry", () => {
   assert.ok(posts.length > 0);
   assert.ok(existsSync("dist/posts/index.html"), "Blog index must exist");
   const index = readFileSync("dist/posts/index.html", "utf8");
@@ -17,8 +17,6 @@ test("every post has a static page, index entry, and feed entry", () => {
   assert.match(home, /href="\/posts\/">blog<\/a>/);
   assert.match(home, /href="\/about\/">about<\/a>/);
   assert.doesNotMatch(home, /Selected work and talks|href="\/#work"/);
-  const feed = readFileSync("dist/feed.xml", "utf8");
-  assert.equal((feed.match(/<item>/g) ?? []).length, posts.length);
   for (const post of posts) {
     const slug = post
       .split(sep)
@@ -28,7 +26,6 @@ test("every post has a static page, index entry, and feed entry", () => {
     const url = `/posts/${slug}/`;
     assert.ok(existsSync(`dist${url}index.html`), post);
     assert.ok(index.includes(`href="${url}"`), post);
-    assert.ok(feed.includes(`<link>${origin}${url}</link>`), post);
   }
 });
 

@@ -2,7 +2,6 @@
 title: "Thoughts on trying to track, do, and be All the Things"
 description: "My talk on self-optimizing yourself into oblivion"
 date: 2018-04-28 07:28:11 -0700
-categories: talks
 relatedLinks:
   - title: "You're Already Doing Just Fine: slides"
     url: https://speakerdeck.com/noelledaley/youre-already-doing-just-fine-thoughts-on-self-optimization
